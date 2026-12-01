@@ -33,9 +33,6 @@ Top-down arcade taxi game: tune the right radio station to unlock Vibe Mode and 
 ###  [Chess 3.33](https://github.com/Jaludex/Chess-3.33)
 Arcade/roguelike take on chess: a 6x6 board, altered piece movements and four original pieces. Written in C++ with SFML and CMake.
 
-###  [The Curious Corner](https://github.com/Jaludex/The-Curious-Corner)
-My personal page on Neocities.
-
 ### More
 - [Competitive-Programming-Problems](https://github.com/Jaludex/Competitive-Programming-Problems): C++ and Python solutions.
 - [TICK-TACK-TOE-FROM-BROKE-STUDENT](https://github.com/Jaludex/TICK-TACK-TOE-FROM-BROKE-STUDENT): Simple tic tac toe i made to learn basic C++ syntax.
