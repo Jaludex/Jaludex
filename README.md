@@ -1,4 +1,4 @@
-<h3 align="center">Hi, I'm Jaludex 👋</h3>
+<h3 align="center">Hi, I'm Jesús León (Jaludex)</h3>
 <p align="center">Systems Engineering student at Universidad de los Andes (ULA), building software and games.</p>
 
 ---
