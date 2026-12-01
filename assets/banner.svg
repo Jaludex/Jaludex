@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260">
+<rect width="1280" height="260" fill="#0D1117"/>
+<rect y="236" width="1280" height="8" fill="#FFC107"/>
+<g fill="#FFC107" opacity=".9"><rect x="0" y="236" width="60" height="8"/></g>
+<text x="640" y="120" font-family="monospace" font-size="72" font-weight="bold" fill="#FFC107" text-anchor="middle">Jaludex</text>
+<text x="640" y="175" font-family="monospace" font-size="28" fill="#C9D1D9" text-anchor="middle">Rust · C++ · Games · Linux</text>
+</svg>
