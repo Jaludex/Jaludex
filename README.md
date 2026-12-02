@@ -13,7 +13,11 @@
 ## Tech stack
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -23,7 +27,7 @@
 ###  [jmultidisplay](https://github.com/Jaludex/jmultidisplay)
 Use an Android device as a touch-enabled extra monitor on Linux. Rust host with a Slint GUI, a custom binary protocol, hardware H.264 encoding (NVENC, VA-API, QSV), virtual monitors through PipeWire/xdg-desktop-portal, and a Kotlin client decoding with `MediaCodec`.
 
-###  [Vibe Taxi](https://github.com/Jaludex/VibeTaxi) · [Play on itch.io](https://jaludex.itch.io/vibe-taxi)
+###  [Vibe Taxi](https://github.com/Jaludex/VibeTaxi) · [Godot Port](https://github.com/Jaludex/VibeTaxi-Godot) · [Play on itch.io](https://jaludex.itch.io/vibe-taxi)
 <img src="assets/vibetaxi.png" alt="Vibe Taxi" width="320" align="right" />
 
 Top-down arcade taxi game: tune the right radio station to unlock Vibe Mode and drift. Born as a Pygame project for a university course, then ported to Godot 4.
@@ -33,9 +37,14 @@ Top-down arcade taxi game: tune the right radio station to unlock Vibe Mode and 
 ###  [Chess 3.33](https://github.com/Jaludex/Chess-3.33)
 Arcade/roguelike take on chess: a 6x6 board, altered piece movements and four original pieces. Written in C++ with SFML and CMake.
 
+###  [Competitive Programming Problems](https://github.com/Jaludex/Competitive-Programming-Problems)
+Personal solutions to algorithmic and competitive programming problems in C++ and Python.
+
 ### More
-- [Competitive-Programming-Problems](https://github.com/Jaludex/Competitive-Programming-Problems): C++ and Python solutions.
+- [NotBook-Notes](https://github.com/Jaludex/NotBook-Notes): Notes app project.
+- [Libreta-Personal-Local](https://github.com/Jaludex/Libreta-Personal-Local): Basic Front-End Web Development final project (HTML/CSS/JavaScript).
 - [TICK-TACK-TOE-FROM-BROKE-STUDENT](https://github.com/Jaludex/TICK-TACK-TOE-FROM-BROKE-STUDENT): Simple tic tac toe i made to learn basic C++ syntax.
+- University project support forks: [Gale](https://github.com/Jaludex/Gale) (Pygame modules) and [VideoGameProgrammingI](https://github.com/Jaludex/VideoGameProgrammingI) (course samples).
 
 ---
 
