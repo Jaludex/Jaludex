@@ -1,5 +1,5 @@
 <h2 align="center">Jesús León (Jaludex)</h2>
-<p align="center">Systems Engineering student at Universidad de los Andes (ULA) — building systems software, Nintendo 3DS homebrew, and games.</p>
+<p align="center">Systems Engineering student at Universidad de los Andes (ULA). Building systems software, Nintendo 3DS homebrew, and games.</p>
 
 ---
 
