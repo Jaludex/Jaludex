@@ -5,7 +5,7 @@
 
 ## About me
 
-- Working on **[jmultidisplay](https://github.com/Jaludex/jmultidisplay)** (Android as an extended virtual monitor for Linux/Windows) and native **Nintendo 3DS** software/engines.
+- Currently working on **[3ds-SparkingComet](https://github.com/Jaludex/3ds-SparkingComet)**, a native Nintendo 3DS port and demake of *Dragon Ball Z: Budokai Tenkaichi 3*, while maintaining **[jmultidisplay](https://github.com/Jaludex/jmultidisplay)** and **[3ds-Jnumcalc](https://github.com/Jaludex/3ds-Jnumcalc)**.
 - I build and publish games on [itch.io](https://jaludex.itch.io).
 - I solve algorithmic problems on [CSES](https://cses.fi/problemset/list/).
 - Reach me at **Jaludex@protonmail.com**.
