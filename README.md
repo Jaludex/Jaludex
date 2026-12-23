@@ -38,7 +38,7 @@
       <img src="assets/jmultidisplay.svg" alt="jmultidisplay" width="56" />
     </td>
     <td>
-      <strong><a href="https://github.com/Jaludex/jmultidisplay">jmultidisplay</a></strong><br />
+      <strong><a href="https://github.com/Jaludex/jmultidisplay">jmultidisplay</a></strong> · <a href="https://github.com/Jaludex/jmultidisplay/releases">Releases</a><br />
       Use an Android device as a touch-enabled extended monitor on Linux and Windows. Rust host with a Slint GUI, custom binary protocol, hardware H.264 encoding (NVENC, VA-API, QSV), virtual monitors via PipeWire/xdg-desktop-portal, and a Kotlin client decoding with <code>MediaCodec</code>.<br />
       <sub>Rust · Kotlin · Slint · PipeWire · H.264</sub>
     </td>
@@ -48,14 +48,13 @@
       <img src="assets/jnumcalc.png" alt="3ds-Jnumcalc" width="56" />
     </td>
     <td>
-      <strong><a href="https://github.com/Jaludex/3ds-Jnumcalc">3ds-Jnumcalc</a></strong><br />
+      <strong><a href="https://github.com/Jaludex/3ds-Jnumcalc">3ds-Jnumcalc</a></strong> · <a href="https://github.com/Jaludex/3ds-Jnumcalc/releases">Releases</a><br />
       Scientific calculator, interactive Desmos-style 2D grapher, 3D surface plotter with stereoscopic 3D, and numerical methods suite for Nintendo 3DS.<br />
       <sub>C++20 · Nintendo 3DS · citro2d · citro3d · PICA200</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="76"></td>
-    <td>
+    <td colspan="2">
       <strong><a href="https://github.com/Jaludex/3ds-SparkingComet">3ds-SparkingComet</a></strong><br />
       Native Old Nintendo 3DS / 2DS port and demake of <em>Dragon Ball Z: Budokai Tenkaichi 3</em>. Runs the decompiled combat engine directly on ARM11 with a native PICA200/<code>citro3d</code> renderer and an offline PC asset cooker.<br />
       <sub>C · Nintendo 3DS · ARM11 · citro3d · PICA200</sub>
