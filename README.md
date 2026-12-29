@@ -54,7 +54,10 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2">
+    <td align="center" width="76">
+      <img src="assets/sparkingcomet.png" alt="3ds-SparkingComet" width="56" />
+    </td>
+    <td>
       <strong><a href="https://github.com/Jaludex/3ds-SparkingComet">3ds-SparkingComet</a></strong><br />
       Native Old Nintendo 3DS / 2DS port and demake of <em>Dragon Ball Z: Budokai Tenkaichi 3</em>. Runs the decompiled combat engine directly on ARM11 with a native PICA200/<code>citro3d</code> renderer and an offline PC asset cooker.<br />
       <sub>C · Nintendo 3DS · ARM11 · citro3d · PICA200</sub>
